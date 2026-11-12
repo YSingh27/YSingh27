@@ -17,7 +17,7 @@
 
 ---
 
-### 🙋‍♂️ About Me
+### <img src="https://api.iconify.design/lucide/user-round.svg?color=%23a78bfa" width="24" height="24" align="center" alt="" /> &nbsp;About Me
 
 ```python
 class Yuvraj:
@@ -33,17 +33,17 @@ class Yuvraj:
     open_to    = "Collaborating on AI and open-source projects"
 ```
 
-- 🤖 Building LLM-powered agents that **reason, use tools and remember context**
-- 🧠 Learning **LangGraph** (ReAct agents, stateful graphs, memory checkpointing) and **CrewAI** (multi-agent crews)
-- 🎙️ Exploring **Speech AI**: speech-to-text with **Whisper** and voice cloning with **Coqui XTTS**
-<!-- TODO: your college / degree / year, e.g. "- 🎓 B.Tech CSE student at XYZ University" -->
-- 👯 Open to collaborating on **AI and open-source projects**
+- <img src="https://api.iconify.design/lucide/bot.svg?color=%23a78bfa" width="18" height="18" align="center" alt="" /> &nbsp;Building LLM-powered agents that **reason, use tools and remember context**
+- <img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23a78bfa" width="18" height="18" align="center" alt="" /> &nbsp;Learning **LangGraph** (ReAct agents, stateful graphs, memory checkpointing) and **CrewAI** (multi-agent crews)
+- <img src="https://api.iconify.design/lucide/audio-lines.svg?color=%23a78bfa" width="18" height="18" align="center" alt="" /> &nbsp;Exploring **Speech AI**: speech-to-text with **Whisper** and voice cloning with **Coqui XTTS**
+<!-- TODO: your college / degree / year, e.g. "- B.Tech CSE student at XYZ University" -->
+- <img src="https://api.iconify.design/lucide/users.svg?color=%23a78bfa" width="18" height="18" align="center" alt="" /> &nbsp;Open to collaborating on **AI and open-source projects**
 
 ---
 
-### 🛠️ Tech Stack I'm Learning & Using
+### <img src="https://api.iconify.design/lucide/layers.svg?color=%23a78bfa" width="24" height="24" align="center" alt="" /> &nbsp;Tech Stack I'm Learning & Using
 
-#### 🤖 Generative & Agentic AI
+#### <img src="https://api.iconify.design/lucide/sparkles.svg?color=%23a78bfa" width="20" height="20" align="center" alt="" /> &nbsp;Generative & Agentic AI
 <p align="left">
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
@@ -55,7 +55,7 @@ class Yuvraj:
   <img src="https://img.shields.io/badge/Coqui%20TTS-2E2E2E?style=for-the-badge&logoColor=white" alt="Coqui TTS" />
 </p>
 
-#### 💻 Languages, Frameworks & Tools
+#### <img src="https://api.iconify.design/lucide/code-xml.svg?color=%23a78bfa" width="20" height="20" align="center" alt="" /> &nbsp;Languages, Frameworks & Tools
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,nextjs,react,tailwind,sqlite,pytorch,git,github,vscode&perline=12" alt="Python, TypeScript, JavaScript, FastAPI, Next.js, React, Tailwind CSS, SQLite, PyTorch, Git, GitHub, VS Code" />
@@ -71,7 +71,7 @@ class Yuvraj:
 
 ---
 
-### 📊 GitHub Stats
+### <img src="https://api.iconify.design/lucide/chart-column.svg?color=%23a78bfa" width="24" height="24" align="center" alt="" /> &nbsp;GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yuvrajchandrawat-commits&theme=tokyonight" alt="GitHub stats" />
@@ -93,7 +93,7 @@ class Yuvraj:
 
 ---
 
-### 🤝 Connect With Me
+### <img src="https://api.iconify.design/lucide/handshake.svg?color=%23a78bfa" width="24" height="24" align="center" alt="" /> &nbsp;Connect With Me
 
 <p align="left">
   <a href="mailto:yuvraj.chandrawat00143@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
