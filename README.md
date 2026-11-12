@@ -36,13 +36,11 @@
 
 ---
 
-<h3 align="center"><img src="https://api.iconify.design/lucide/mail.svg?color=%23a78bfa" width="24" height="24" align="top" alt="" /> &nbsp;Let's Connect</h3>
+### <img src="https://api.iconify.design/lucide/mail.svg?color=%23a78bfa" width="24" height="24" align="top" alt="" /> &nbsp;Let's Connect
 
-<p align="center">You can reach out to me via mail</p>
+You can reach out to me via mail
 
-<p align="center">
-  <a href="mailto:yuvraj.chandrawat00143@gmail.com"><img src="https://img.shields.io/badge/yuvraj.chandrawat00143@gmail.com-302b63?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<a href="mailto:yuvraj.chandrawat00143@gmail.com"><img src="https://img.shields.io/badge/yuvraj.chandrawat00143@gmail.com-302b63?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <!-- Footer -->
 <p align="center">
