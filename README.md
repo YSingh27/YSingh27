@@ -12,10 +12,6 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=yuvrajchandrawat-commits&label=Profile%20views&color=a78bfa&style=for-the-badge" alt="profile views" />
-  <a href="mailto:yuvraj.chandrawat00143@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <!-- TODO: add your LinkedIn, then uncomment
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  -->
 </p>
 
 ---
@@ -40,46 +36,12 @@
 
 ---
 
-### <img src="https://api.iconify.design/lucide/layers.svg?color=%23a78bfa" width="24" height="24" align="center" alt="" /> &nbsp;Tech Stack
+<h3 align="center"><img src="https://api.iconify.design/lucide/mail.svg?color=%23a78bfa" width="24" height="24" align="center" alt="" /> &nbsp;Let's Connect</h3>
 
-#### <img src="https://api.iconify.design/lucide/sparkles.svg?color=%23a78bfa" width="20" height="20" align="center" alt="" /> &nbsp;Generative & Agentic AI
-<p align="left">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logoColor=white" alt="CrewAI" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/OpenAI%20Whisper-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Whisper" />
-  <img src="https://img.shields.io/badge/Coqui%20TTS-2E2E2E?style=for-the-badge&logoColor=white" alt="Coqui TTS" />
-</p>
-
-#### <img src="https://api.iconify.design/lucide/code-xml.svg?color=%23a78bfa" width="20" height="20" align="center" alt="" /> &nbsp;Languages, Frameworks & Tools
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,nextjs,react,tailwind,sqlite,pytorch,git,github,vscode&perline=12" alt="Python, TypeScript, JavaScript, FastAPI, Next.js, React, Tailwind CSS, SQLite, PyTorch, Git, GitHub, VS Code" />
-  </a>
-</p>
-
----
-
-### <img src="https://api.iconify.design/lucide/chart-column.svg?color=%23a78bfa" width="24" height="24" align="center" alt="" /> &nbsp;GitHub Stats
+<p align="center">You can reach out to me via mail</p>
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yuvrajchandrawat-commits&theme=tokyonight" alt="GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=yuvrajchandrawat-commits&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<!-- Contribution snake (generated daily by .github/workflows/snake.yml) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuvrajchandrawat-commits/yuvrajchandrawat-commits/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yuvrajchandrawat-commits/yuvrajchandrawat-commits/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/yuvrajchandrawat-commits/yuvrajchandrawat-commits/output/github-snake-dark.svg" alt="Snake eating my contribution graph" />
-  </picture>
+  <a href="mailto:yuvraj.chandrawat00143@gmail.com"><img src="https://img.shields.io/badge/yuvraj.chandrawat00143@gmail.com-302b63?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <!-- Footer -->
