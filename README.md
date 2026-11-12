@@ -34,14 +34,6 @@
 ```
 <!-- TODO: add "education": "B.Tech CSE, XYZ University (2023-2027)" to the JSON above -->
 
----
-
-### <img src="https://api.iconify.design/lucide/mail.svg?color=%23a78bfa" width="24" height="24" align="top" alt="" /> &nbsp;Let's Connect
-
-You can reach out to me via mail
-
-<a href="mailto:yuvraj.chandrawat00143@gmail.com"><img src="https://img.shields.io/badge/yuvraj.chandrawat00143@gmail.com-302b63?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
 <!-- Footer -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="" />
