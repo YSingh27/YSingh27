@@ -1,23 +1,43 @@
-<h1 align="center">Hi 👋, I'm Yuvraj Singh Chandrawat</h1>
-<h3 align="center">Developer learning AI and full-stack development with Python, FastAPI and Next.js</h3>
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Yuvraj%20Singh%20Chandrawat&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Generative%20AI%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Full-Stack%20Development&descAlignY=58&descSize=18" alt="Yuvraj Singh Chandrawat" />
+</p>
+
+<!-- Typing animation -->
+<p align="center">
+  <a href="https://github.com/yuvrajchandrawat-commits">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&lines=Learning+Agentic+AI+with+LangGraph;Building+multi-agent+crews+with+CrewAI;Exploring+Generative+AI+and+LLMs;Chaining+LLMs+and+tools+with+LangChain;Speech+AI%3A+Whisper+%2B+XTTS+voice+cloning;Full-Stack%3A+FastAPI+%2B+Next.js" alt="Typing animation of the tech I'm learning" />
+  </a>
+</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yuvrajchandrawat-commits&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=yuvrajchandrawat-commits&label=Profile%20views&color=a78bfa&style=for-the-badge" alt="profile views" />
+  <a href="mailto:yuvraj.chandrawat00143@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
 ### 🙋‍♂️ About Me
 
-- 🤖 Exploring **Generative AI** and **Agentic AI**: building LLM-powered agents that reason, use tools and remember context
-- 🧠 Learning **LangChain**, **LangGraph** (ReAct agents, stateful graphs, memory checkpointing) and **CrewAI** (multi-agent crews)
-- ✨ Working with LLMs like **Google Gemini** through APIs and prompt engineering
-- 🎙️ Learning **Speech AI**: speech-to-text with **OpenAI Whisper** and text-to-speech / voice cloning with **Coqui XTTS**
-- 🌐 Building full-stack apps with **FastAPI** on the backend and **Next.js + React + Tailwind CSS** on the frontend
-- 🧪 Writing tests with **pytest** and learning clean, async Python
+```python
+class Yuvraj:
+    role       = "Developer learning AI & full-stack development"
+    exploring  = ["Generative AI", "Agentic AI", "Speech AI"]
+    frameworks = {
+        "agents":   ["LangChain", "LangGraph", "CrewAI"],
+        "llms":     ["Google Gemini", "Prompt Engineering"],
+        "speech":   ["OpenAI Whisper", "Coqui XTTS"],
+        "backend":  ["FastAPI", "Pydantic", "SQLite"],
+        "frontend": ["Next.js", "React", "Tailwind CSS"],
+    }
+    open_to    = "Collaborating on AI and open-source projects"
+```
+
+- 🤖 Building LLM-powered agents that **reason, use tools and remember context**
+- 🧠 Learning **LangGraph** (ReAct agents, stateful graphs, memory checkpointing) and **CrewAI** (multi-agent crews)
+- 🎙️ Exploring **Speech AI**: speech-to-text with **Whisper** and voice cloning with **Coqui XTTS**
 <!-- TODO: your college / degree / year, e.g. "- 🎓 B.Tech CSE student at XYZ University" -->
-- 👯 I'm open to collaborating on **AI and open-source projects**
-- 📫 Reach me at **yuvraj.chandrawat00143@gmail.com**
+- 👯 Open to collaborating on **AI and open-source projects**
 
 ---
 
@@ -35,29 +55,17 @@
   <img src="https://img.shields.io/badge/Coqui%20TTS-2E2E2E?style=for-the-badge&logoColor=white" alt="Coqui TTS" />
 </p>
 
-#### ⚙️ Backend
+#### 💻 Languages, Frameworks & Tools
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,nextjs,react,tailwind,sqlite,pytorch,git,github,vscode&perline=12" alt="Python, TypeScript, JavaScript, FastAPI, Next.js, React, Tailwind CSS, SQLite, PyTorch, Git, GitHub, VS Code" />
+  </a>
+</p>
+
+<p align="left">
   <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
-</p>
-
-#### 🎨 Frontend
-<p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
-
-#### 🧰 Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
 </p>
 
@@ -66,12 +74,21 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yuvrajchandrawat-commits&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuvrajchandrawat-commits&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yuvrajchandrawat-commits&theme=tokyonight" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yuvrajchandrawat-commits&theme=tokyonight" alt="Most commit language" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=yuvrajchandrawat-commits&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=yuvrajchandrawat-commits&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<!-- Contribution snake (generated daily by .github/workflows/snake.yml) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuvrajchandrawat-commits/yuvrajchandrawat-commits/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yuvrajchandrawat-commits/yuvrajchandrawat-commits/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/yuvrajchandrawat-commits/yuvrajchandrawat-commits/output/github-snake-dark.svg" alt="Snake eating my contribution graph" />
+  </picture>
 </p>
 
 ---
@@ -79,10 +96,13 @@
 ### 🤝 Connect With Me
 
 <p align="left">
-  <a href="mailto:yuvraj.chandrawat00143@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:yuvraj.chandrawat00143@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <!-- TODO: add your LinkedIn, then uncomment
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   -->
 </p>
 
-<p align="center"><i>⭐ Thanks for visiting!</i></p>
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="" />
+</p>
