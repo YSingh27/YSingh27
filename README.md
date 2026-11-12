@@ -16,7 +16,7 @@
 
 ---
 
-### <img src="https://api.iconify.design/lucide/user-round.svg?color=%23a78bfa" width="24" height="24" align="center" alt="" /> &nbsp;About Me
+### <img src="https://api.iconify.design/lucide/user-round.svg?color=%23a78bfa" width="24" height="24" align="top" alt="" /> &nbsp;About Me
 
 ```json
 {
@@ -36,7 +36,7 @@
 
 ---
 
-<h3 align="center"><img src="https://api.iconify.design/lucide/mail.svg?color=%23a78bfa" width="24" height="24" align="center" alt="" /> &nbsp;Let's Connect</h3>
+<h3 align="center"><img src="https://api.iconify.design/lucide/mail.svg?color=%23a78bfa" width="24" height="24" align="top" alt="" /> &nbsp;Let's Connect</h3>
 
 <p align="center">You can reach out to me via mail</p>
 
